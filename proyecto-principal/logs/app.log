@@ -1,0 +1,2 @@
+2026-12-13 17:44:11,479 INFO  es.iesguzmanes.app.Main Resultado de Calculadora.sumar(2, 3): 5
+2026-12-13 17:44:11,486 ERROR es.iesguzmanes.app.Main Error provocado para comprobar el registro en consola y en logs/app.log
