@@ -1,0 +1,1 @@
+Lo primero es que ahora Maven se encarga de exportar las librerías con el comando. Al añadir el los jars al buildpath se enlaza en el pom.xml. Y además Maven gestiona por si solo las dependencias.
